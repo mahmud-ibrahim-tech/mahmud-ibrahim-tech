@@ -1,16 +1,224 @@
-## Hi there 👋
+# Hi, I'm Mahmud Ibrahim 👋
 
-<!--
-**mahmud-ibrahim-tech/mahmud-ibrahim-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Mechatronics | Software Engineering | Robotics | Automation | Cybersecurity | Cloud & DevOps
 
-Here are some ideas to get you started:
+📍 Bochum, Germany
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+I am an aspiring mechatronics technician and technology enthusiast with a background in programming and a strong passion for engineering, software development, robotics and intelligent industrial systems.
+
+My long-term goal is to combine mechanical engineering, electronics, computer science, industrial automation and cybersecurity to develop reliable, secure and intelligent technological systems.
+
+I believe in continuous learning, practical experimentation, problem-solving and interdisciplinary engineering.
+
+I develop educational projects, test implementations and improve my technical knowledge through hands-on practice and AI-assisted learning.
+
+---
+
+## 🛠️ Technical Background
+
+### Programming Languages
+
+- Python
+- Java
+- C++
+- JavaScript
+- HTML & CSS
+- SQL
+
+### Software Development
+
+- Object-Oriented Programming (OOP)
+- Modular Software Architecture
+- Backend & Frontend Development
+- REST APIs
+- Database Fundamentals
+- Software Testing & Debugging
+
+### Tools & Technologies
+
+- Git & GitHub
+- Visual Studio Code
+- Streamlit
+- Plotly
+- Spring Boot
+- Angular
+- PostgreSQL
+- MySQL
+
+---
+
+## 🚀 Learning Roadmap & Technical Interests
+
+| Domain | Technologies & Topics |
+|---|---|
+| Mechatronics | Mechanics, Electronics, Electrotechnics, Control Systems |
+| Robotics | Forward & Inverse Kinematics, Motion Control, Industrial Robots |
+| Industrial Automation | PLC, SPS, Siemens TIA Portal, HMI, SCADA |
+| Industry 4.0 | Smart Factories, Digital Twins, Predictive Maintenance |
+| Software Engineering | Architecture, Design Patterns, Algorithms, Testing |
+| Backend Development | Spring Boot, FastAPI, REST APIs, Microservices |
+| Frontend Development | Angular, JavaScript, TypeScript, HTML, CSS |
+| Cybersecurity | Network Security, Application Security, Defensive Security, Ethical Hacking |
+| Industrial Cybersecurity | OT Security, ICS Security, Industrial Networks |
+| Cloud Computing | AWS, Microsoft Azure, Google Cloud |
+| DevOps | Linux, Docker, Kubernetes, CI/CD, GitHub Actions |
+| DevSecOps | Secure Development, Security Automation, Vulnerability Management |
+| Infrastructure as Code | Terraform, Ansible |
+| Artificial Intelligence | Machine Learning, Computer Vision, AI Agents |
+| Embedded Systems | Arduino, ESP32, STM32, Raspberry Pi |
+| Internet of Things | Sensors, Actuators, MQTT, Industrial IoT |
+| Networking | TCP/IP, DNS, HTTP, VLAN, Firewalls |
+| Automotive Technology | CAN Bus, Vehicle Electronics, Diagnostics, Electric Vehicles |
+| Data Engineering | SQL, Data Processing, Analytics, Data Pipelines |
+| System Administration | Linux, Windows, Virtualization, Server Management |
+
+---
+
+## 📂 Featured Projects
+
+### 🤖 01 — Industrial Robotic Arm
+
+Interactive 3D industrial robotic arm simulation with joint control, forward kinematics and automated pick-and-place operations.
+
+**Key Features:**
+
+- Interactive 3D visualization
+- Independent joint control
+- Forward kinematics
+- Automatic pick-and-place simulation
+- Gripper control
+- Unit testing
+
+[Source Code](https://github.com/mahmud-ibrahim-tech/industrial-robotic-arm) | [Live Demo](https://mahmud-robotic-arm.streamlit.app)
+
+---
+
+### 🏭 02 — Smart Industrial Automation
+
+Industrial production simulation featuring conveyor control, sensor integration, quality inspection, fault detection and real-time HMI monitoring.
+
+**Key Features:**
+
+- Conveyor belt simulation
+- Sensor integration
+- Quality control
+- Fault detection
+- Simulated emergency stop
+- Interactive production dashboard
+
+[Source Code](https://github.com/mahmud-ibrahim-tech/smart-industrial-automation) | [Live Demo](https://mahmud-industrial-automation.streamlit.app)
+
+---
+
+### 📊 03 — Smart Factory Monitoring
+
+Industrial machine monitoring and sensor simulation with real-time visualization and equipment status monitoring.
+
+**Key Features:**
+
+- Industrial sensor simulation
+- Machine status monitoring
+- Real-time data visualization
+- Warning and critical status detection
+- Historical data analysis
+- CSV data export
+
+[Source Code](https://github.com/mahmud-ibrahim-tech/smart-factory-monitoring) | [Live Demo](https://mahmud-smart-factory.streamlit.app)
+
+---
+
+### 🚦 04 — Smart Traffic Light Control
+
+Automated traffic light simulation with finite state transitions, timing control and event logging.
+
+**Key Features:**
+
+- Finite State Machine (FSM)
+- Automated signal transitions
+- Countdown timer
+- Start, pause and reset controls
+- Event logging
+- Interactive visualization
+
+[Source Code](https://github.com/mahmud-ibrahim-tech/smart-traffic-light-control)
+
+---
+
+## ⚙️ Engineering & Development Practices
+
+- Object-Oriented Design
+- Separation of Concerns
+- Modular Software Architecture
+- Clean Code Principles
+- Unit Testing
+- Debugging & Troubleshooting
+- Version Control
+- Technical Documentation
+- System Simulation
+- Data Visualization
+- Continuous Learning
+- Problem-Solving
+
+---
+
+## 📈 Portfolio Progress
+
+| Category | Progress |
+|---|---|
+| Completed Learning Projects | 4 |
+| Successful Unit Tests | 34 |
+| Industrial Automation | Active Learning |
+| Robotics | Active Learning |
+| Software Engineering | Continuous Development |
+| Cybersecurity | Learning Roadmap |
+| Cloud Computing | Learning Roadmap |
+| DevOps & DevSecOps | Learning Roadmap |
+| Artificial Intelligence | Learning Roadmap |
+| Embedded Systems & IoT | Learning Roadmap |
+
+All industrial and robotic projects are educational simulations and are not intended for controlling real machines or safety-critical systems.
+
+---
+
+## 🌍 Languages
+
+- Kurdish — Native
+- Arabic — Fluent
+- German — B2
+- English — B1
+- French — B1
+
+---
+
+## 🎯 Professional Vision
+
+My ambition is to develop interdisciplinary expertise across engineering, software development, industrial automation, robotics, cybersecurity and modern cloud infrastructure.
+
+I aim to contribute to the development of intelligent, secure, connected and sustainable technological systems.
+
+### Long-Term Areas of Interest
+
+- Industrial Mechatronics
+- Robotics & Automation Engineering
+- Software Engineering
+- Industrial IT & OT Security
+- Cloud Engineering
+- DevOps & DevSecOps
+- Artificial Intelligence
+- Smart Manufacturing
+- Automotive Technology
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: [Mahmud Ibrahim](https://github.com/mahmud-ibrahim-tech)
+- Location: Bochum, Germany
+
+---
+
+> Learn. Understand. Build. Test. Improve.

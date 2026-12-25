@@ -80,6 +80,19 @@ I develop educational projects, test implementations and improve my technical kn
 
 ## 📂 Featured Projects
 
+### 🛡️ 05 — Industrial Cyber-Physical Security
+
+Educational industrial cybersecurity simulation combining synthetic device telemetry, operational and security alerts, and defensive event analysis.
+
+- Six simulated scenarios and four industrial device types
+- Rule-based detection and severity classification
+- Streamlit dashboard, incident filtering and CSV export
+- SQLite event storage and optional local FastAPI interface
+
+[Source Code](https://github.com/mahmud-ibrahim-tech/industrial-cyber-physical-security)
+
+---
+
 ### 🤖 01 — Industrial Robotic Arm
 
 Interactive 3D industrial robotic arm simulation with joint control, forward kinematics and automated pick-and-place operations.
@@ -169,12 +182,12 @@ Automated traffic light simulation with finite state transitions, timing control
 
 | Category | Progress |
 |---|---|
-| Completed Learning Projects | 4 |
-| Successful Unit Tests | 34 |
+| Completed Learning Projects | 5 |
+| Previously reported successful unit tests | 34 |
 | Industrial Automation | Active Learning |
 | Robotics | Active Learning |
 | Software Engineering | Continuous Development |
-| Cybersecurity | Learning Roadmap |
+| Cybersecurity | Active Learning |
 | Cloud Computing | Learning Roadmap |
 | DevOps & DevSecOps | Learning Roadmap |
 | Artificial Intelligence | Learning Roadmap |

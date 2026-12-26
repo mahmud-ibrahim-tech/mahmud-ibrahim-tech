@@ -2,7 +2,7 @@
 
 ### Mechatronics | Software Engineering | Robotics | Automation | Cybersecurity | Cloud & DevOps
 
-📍 Bochum, Germany
+📍 Bochum, Germany · Seeking a mechatronics or automation apprenticeship for 2027
 
 ---
 
@@ -87,9 +87,9 @@ Educational industrial cybersecurity simulation combining synthetic device telem
 - Six simulated scenarios and four industrial device types
 - Rule-based detection and severity classification
 - Streamlit dashboard, incident filtering and CSV export
-- SQLite event storage and optional local FastAPI interface
+- Session-isolated dashboard history; separate SQLite storage and optional local FastAPI interface
 
-[Source Code](https://github.com/mahmud-ibrahim-tech/industrial-cyber-physical-security)
+[Source Code](https://github.com/mahmud-ibrahim-tech/industrial-cyber-physical-security) | [Live Demo](https://mahmud-industrial-security.streamlit.app/) | [LinkedIn Post](https://www.linkedin.com/feed/update/urn:li:activity:7542735803865673729/)
 
 ---
 
@@ -157,7 +157,7 @@ Automated traffic light simulation with finite state transitions, timing control
 - Event logging
 - Interactive visualization
 
-[Source Code](https://github.com/mahmud-ibrahim-tech/smart-traffic-light-control)
+[Source Code](https://github.com/mahmud-ibrahim-tech/smart-traffic-light-control) | [Live Demo](https://mahmud-smart-traffic.streamlit.app)
 
 ---
 
@@ -183,7 +183,7 @@ Automated traffic light simulation with finite state transitions, timing control
 | Category | Progress |
 |---|---|
 | Completed Learning Projects | 5 |
-| Previously reported successful unit tests | 34 |
+| Successful automated tests (GitHub Actions, Dec 2026) | 48 |
 | Industrial Automation | Active Learning |
 | Robotics | Active Learning |
 | Software Engineering | Continuous Development |
@@ -230,6 +230,7 @@ I aim to contribute to the development of intelligent, secure, connected and sus
 ## 📫 Connect With Me
 
 - GitHub: [Mahmud Ibrahim](https://github.com/mahmud-ibrahim-tech)
+- LinkedIn: [Mahmud Ibrahim](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
 - Location: Bochum, Germany
 
 ---

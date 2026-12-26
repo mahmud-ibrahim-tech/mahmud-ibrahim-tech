@@ -14,7 +14,7 @@ My long-term goal is to combine mechanical engineering, electronics, computer sc
 
 I believe in continuous learning, practical experimentation, problem-solving and interdisciplinary engineering.
 
-I develop educational projects, test implementations and improve my technical knowledge through hands-on practice and AI-assisted learning.
+I develop educational projects, test implementations and improve my technical knowledge through practical learning and hands-on experimentation.
 
 ---
 

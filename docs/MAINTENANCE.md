@@ -10,3 +10,10 @@ Statisches Portfolio von Mahmud Ibrahim. Keine externe Bibliothek, keine Server-
 - Live-Simulationen bleiben eigenständig. Die Challenges sind vereinfachte Beispiele, die keine Daten zu realen Maschinen übertragen.
 
 Neue Station: einen Eintrag in `modules.js` anlegen, eine CSS-Bildklasse ergänzen, Testzahlen prüfen und die Links im Recruiter Mode und den Projektkarten testen. Keine Anmeldedaten im Portfolio speichern.
+
+## Digital Twin
+
+- `twin/engine.js` enthält das unabhängige Zustandsmodell mit deterministischen Übergängen.
+- `twin/ui.js` verbindet Bedienung und Darstellung; `twin/twin.css` definiert responsive Gestaltung.
+- Test: `node --test docs/twin/engine.test.cjs`.
+- Die fünf ursprünglichen Streamlit-Simulationen bleiben eigenständig; kein API- oder Maschinenzugriff.

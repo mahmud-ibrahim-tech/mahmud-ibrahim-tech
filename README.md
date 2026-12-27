@@ -6,7 +6,7 @@
 
 [Explore the interactive MI LAB portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/) · [LinkedIn](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
 
-Explore five interconnected portfolio stations, solve simplified engineering challenges, then launch the independent simulations or investigate the source code.
+Explore five portfolio stations, then try their independent integrated learning model: [MI LAB Digital Twin](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/). Solve simplified engineering challenges, launch the individual simulations, or investigate the source code.
 
 ### Mechatronics | Software Engineering | Robotics | Automation | Cybersecurity | Cloud & DevOps
 
@@ -87,6 +87,14 @@ I develop educational projects, test implementations and improve my technical kn
 ---
 
 ## 📂 Featured Projects
+
+### 06 — MI LAB Digital Twin: System Integration
+
+An interactive, independent educational model of factory logistics, material flow, robot production, temperature monitoring and simulated safety responses. Includes fault injection, recovery controls, a live model chart and CSV event export. Sixteen deterministic model tests passed locally.
+
+[Live Demo](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) | [Source Code](docs/twin/) | [Learning Guide](docs/twin/README.md)
+
+---
 
 ### 🛡️ 05 — Industrial Cyber-Physical Security
 
@@ -190,7 +198,7 @@ Automated traffic light simulation with finite state transitions, timing control
 
 | Category | Progress |
 |---|---|
-| Completed Learning Projects | 5 |
+| Completed Learning Projects | 5 independent applications + 1 integrated learning model |
 | Successful automated tests (GitHub Actions, Dec 2026) | 56 |
 | Industrial Automation | Active Learning |
 | Robotics | Active Learning |

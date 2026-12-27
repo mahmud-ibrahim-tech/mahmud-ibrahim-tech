@@ -90,7 +90,7 @@ I develop educational projects, test implementations and improve my technical kn
 
 ### 06 — MI LAB Digital Twin: System Integration
 
-An interactive, independent educational model of factory logistics, material flow, robot production, temperature monitoring and simulated safety responses. Includes fault injection, recovery controls, a live model chart and CSV event export. Sixteen deterministic model tests passed locally.
+An interactive, independent educational model of factory logistics, material flow, robot production, temperature monitoring and simulated safety responses. Includes fault injection, recovery controls, a live model chart and CSV event export. Sixteen deterministic model tests passed in GitHub Actions.
 
 [Live Demo](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) | [Source Code](docs/twin/) | [Learning Guide](docs/twin/README.md)
 
@@ -111,7 +111,7 @@ Educational industrial cybersecurity simulation combining synthetic device telem
 
 ### 🤖 01 — Industrial Robotic Arm
 
-Interactive 2D and 3D industrial robotic arm simulation with joint control, forward kinematics and automated pick-and-place operations. Version 1.1 adds browser-compatible side and top views without WebGL.
+Interactive 2D and 3D industrial robotic arm simulation with joint control, forward kinematics and automated pick-and-place operations. Version 1.2 adds a WebGL-free isometric default view alongside side/top views and optional interactive 3D.
 
 **Key Features:**
 
@@ -199,7 +199,7 @@ Automated traffic light simulation with finite state transitions, timing control
 | Category | Progress |
 |---|---|
 | Completed Learning Projects | 5 independent applications + 1 integrated learning model |
-| Successful automated tests (GitHub Actions, Dec 2026) | 56 |
+| Successful automated tests (GitHub Actions, Dec 2026) | 74 |
 | Industrial Automation | Active Learning |
 | Robotics | Active Learning |
 | Software Engineering | Continuous Development |

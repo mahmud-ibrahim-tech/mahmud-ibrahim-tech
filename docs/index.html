@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MI LAB — Mahmud Ibrahim | Engineering Portfolio</title>
+<meta name="description" content="Mahmud Ibrahim: interaktives Engineering-Portfolio mit fünf Lernsimulationen zu Robotik, Automatisierung, Monitoring, Verkehr und industrieller Cybersecurity.">
+<meta name="theme-color" content="#0b121b">
+<link rel="icon" href="logo.webp"><link rel="stylesheet" href="style.css">
+<script src="modules.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#lab">Zum Labor springen</a>
+<header class="nav"><a href="#top" class="brand"><img src="logo.webp" width="48" height="48" alt="MI"><span>MI<span class="accent">.</span> LAB<small>MAHMUD IBRAHIM</small></span></a><nav aria-label="Navigation"><a href="#lab" id="nav-lab">Labor</a><a href="#about">Profil</a><a href="https://github.com/mahmud-ibrahim-tech" target="_blank" rel="noopener">GitHub ↗</a></nav><button class="mode" id="mode" type="button" aria-pressed="false">Recruiter Mode</button></header>
+<main id="top">
+<section class="hero">
+<div class="hero-copy"><div class="indicator"><i></i> FÜNF INTERAKTIVE LERNPROJEKTE</div>
+<h1>Machines follow<br>instructions.<br><em>I question them.</em></h1>
+<p>Ich bin Mahmud Ibrahim. Ich lerne, wie Mechanik, Elektronik und Software zusammenspielen – und mache diese Zusammenhänge erlebbar.</p>
+<div class="actions"><a class="primary" href="#lab" id="start">Labor betreten <span>↘</span></a><a class="secondary" href="#about">Mein Profil</a></div>
+<div class="facts"><div><strong>05</strong><small>Simulationen</small></div><div><strong>56</strong><small>Geprüfte Unit-Tests</small></div><div><strong>2027</strong><small>Ausbildungsziel</small></div></div></div>
+<div class="hero-art" aria-label="MI Engineering Lab Design"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="logo-halo"><img src="logo.webp" alt="MI Monogramm – Mahmud Ibrahim"></div><div class="hero-sign"><b>MI ENGINEERING LAB</b><span>THE HUMAN BEHIND THE MACHINE</span></div><div class="boot"><i></i> LAB BEREIT <span>• Vorerst.</span></div></div>
+</section>
+<section class="lab" id="lab">
+<div class="section-head"><div><p class="kicker">CONTROL ROOM / LEARNING SIMULATIONS</p><h2>Fünf Systeme.<br>Eine Mission: verstehen.</h2><p>Wähle eine Station und triff eine Entscheidung. Jede Challenge ist eine vereinfachte Simulation, kein Eingriff in echte Technik.</p></div><div class="progress-box"><span>Erkundungsfortschritt</span><strong id="score">0 / 5</strong><progress id="progress" max="5" value="0">0 / 5</progress><small>Nur lokal in diesem Browser</small></div></div>
+<div class="module-grid" id="module-grid" aria-label="Projektstationen"></div>
+<section class="console" id="console" aria-labelledby="mission-title">
+<div class="console-top"><div><p class="kicker" id="chapter">STATION 01</p><h2 id="mission-title" tabindex="-1">Robotik</h2></div><span class="live" id="status">● SIMULATION</span></div>
+<div class="console-body"><div class="mission-media" id="mission-media"><div class="media-caption" id="media-caption"></div></div>
+<div class="mission-panel"><p id="scenario"></p><div id="metric-grid" class="metrics"></div><h3 id="question"></h3><div id="choices" class="choices"></div><div id="feedback" aria-live="polite" class="feedback" hidden></div></div></div>
+<div class="console-bottom"><div><span class="small-label">ECHTES LERNPROJEKT</span><p id="tech"></p></div><div class="actions"><a id="demo" class="primary" href="https://mahmud-robotic-arm.streamlit.app/" target="_blank" rel="noopener">Live-Simulation ↗</a><a id="code" class="secondary" href="https://github.com/mahmud-ibrahim-tech/industrial-robotic-arm" target="_blank" rel="noopener">Quellcode ↗</a><button type="button" class="secondary" id="next">Nächste Station →</button></div></div>
+</section>
+<div class="log-strip"><span>LAB-EREIGNISSE</span><span id="event" aria-live="polite">Alle Lernsimulationen bereit. Zumindest bevor du angekommen bist.</span></div>
+</section>
+<section id="about" class="about"><div><p class="kicker">THE HUMAN BEHIND THE MACHINE</p><h2>Mahmud Ibrahim</h2><p>Technikbegeistert, lernbereit und auf der Suche nach einem Ausbildungsplatz als Mechatroniker oder in der Automatisierungstechnik ab 2027. Ich dokumentiere Lernprojekte, teste ihre Logik und verbessere sie Schritt für Schritt.</p><div class="actions"><a class="primary" href="https://www.linkedin.com/in/mahmud-ibrahim-tech/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="secondary" href="https://github.com/mahmud-ibrahim-tech" target="_blank" rel="noopener">GitHub ↗</a></div></div><div class="quote"><img src="logo.webp" alt="" width="90" height="90"><p>I'm not a finished product.<br><em>I'm a work in progress.</em></p><span>Think. Build. Test. Improve.</span></div></section>
+<section id="recruiter" class="recruiter" hidden><div class="section-head"><div><p class="kicker">RECRUITER MODE</p><h2>Portfolio im Überblick</h2><p>Ausbildung 2027: Mechatronik oder Automatisierungstechnik · Bochum</p></div></div><div class="recruiter-list" id="recruiter-list"></div><p class="note">Alle Anwendungen sind Lernsimulationen, keine zertifizierten Industrie- oder Sicherheitsprodukte. Die zuletzt verifizierten Testzahlen stammen aus GitHub Actions.</p></section>
+</main><footer><div class="brand"><img src="logo.webp" alt="" width="34" height="34"><span>MI<span class="accent">.</span> LAB</span></div><span>Mahmud Ibrahim · Engineering portfolio · Lernsimulationen</span><a href="#top">Zurück nach oben ↑</a></footer>
+</body></html>

@@ -1,4 +1,12 @@
-# Hi, I'm Mahmud Ibrahim 👋
+<p align="center"><img src="docs/logo.webp" alt="MI LAB — Mahmud Ibrahim" width="150"></p>
+
+# Mahmud Ibrahim · MI Engineering Lab
+
+**Machines follow instructions. I question them.**
+
+[Explore the interactive MI LAB portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/) · [LinkedIn](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
+
+Explore five interconnected portfolio stations, solve simplified engineering challenges, then launch the independent simulations or investigate the source code.
 
 ### Mechatronics | Software Engineering | Robotics | Automation | Cybersecurity | Cloud & DevOps
 

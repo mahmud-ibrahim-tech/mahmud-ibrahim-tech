@@ -95,11 +95,11 @@ Educational industrial cybersecurity simulation combining synthetic device telem
 
 ### 🤖 01 — Industrial Robotic Arm
 
-Interactive 3D industrial robotic arm simulation with joint control, forward kinematics and automated pick-and-place operations.
+Interactive 2D and 3D industrial robotic arm simulation with joint control, forward kinematics and automated pick-and-place operations. Version 1.1 adds browser-compatible side and top views without WebGL.
 
 **Key Features:**
 
-- Interactive 3D visualization
+- Interactive 3D visualization and WebGL-free 2D side/top views
 - Independent joint control
 - Forward kinematics
 - Automatic pick-and-place simulation
@@ -183,7 +183,7 @@ Automated traffic light simulation with finite state transitions, timing control
 | Category | Progress |
 |---|---|
 | Completed Learning Projects | 5 |
-| Successful automated tests (GitHub Actions, Dec 2026) | 48 |
+| Successful automated tests (GitHub Actions, Dec 2026) | 56 |
 | Industrial Automation | Active Learning |
 | Robotics | Active Learning |
 | Software Engineering | Continuous Development |

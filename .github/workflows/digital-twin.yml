@@ -2,7 +2,7 @@ name: Digital Twin tests
 on:
   push:
     paths:
-      - 'docs/twin/**'
+      - 'docs/**'
       - '.github/workflows/digital-twin.yml'
   workflow_dispatch:
 permissions:
@@ -17,3 +17,5 @@ jobs:
           node-version: '22'
       - run: node --test docs/twin/engine.test.cjs
       - run: node --check docs/twin/ui.js
+      - run: node --check docs/app.js
+      - run: node --check docs/modules.js

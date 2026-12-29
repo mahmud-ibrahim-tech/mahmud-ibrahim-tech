@@ -1,4 +1,4 @@
-/* MI LAB — independent educational model. No real equipment or network I/O. */
+/* Mahmud Ibrahim — independent educational model. No real equipment or network I/O. */
 (function(root,factory){const api=factory();if(typeof module==='object'&&module.exports)module.exports=api;else root.TwinEngine=api;})(typeof globalThis!=='undefined'?globalThis:this,()=>{
   const LIMIT=24, TARGET=45;
   const initial=()=>({tick:0,raw:12,buffer:0,produced:0,delivered:0,temp:36,speed:2,gate:true,cooling:false,isolated:false,conveyorFault:false,robotFault:false,cyber:false,energy:0,activeTicks:0,stoppedTicks:0,log:[{t:0,msg:'Schicht bereit. Heute bitte ohne Drama.',kind:'info'}],history:[]});

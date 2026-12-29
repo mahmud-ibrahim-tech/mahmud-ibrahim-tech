@@ -1,4 +1,4 @@
-# MI LAB · Digital Twin – System Integration
+# Mahmud Ibrahim · Digital Twin – System Integration
 
 **Mahmud Ibrahim** · Educational project, not a physical digital twin or a safety-certified control system.
 
@@ -6,7 +6,7 @@
 
 Wie hängen Materialfluss, Roboterbewegung, Temperatur und Anlagenzustände in einer Fabrik zusammen? Das ist die Frage hinter dieser vereinfachten Lernsimulation. Ich möchte das Zusammenspiel der Systeme verstehen, nicht eine echte Anlage nachbilden.
 
-[**Interaktive Demo öffnen**](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/actions) · [MI LAB Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
+[**Interaktive Demo öffnen**](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/actions) · [Technikportfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
 
 ## Vereinfachtes Funktionsmodell
 

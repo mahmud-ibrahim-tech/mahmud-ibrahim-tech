@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/banner.webp" alt="MI LAB — Mahmud Ibrahim: künstlerische Illustration eines technischen Lernarbeitsplatzes" width="100%"></p>
+<p align="center"><img src="docs/logo.webp" alt="Persönliches Monogramm – Mahmud Ibrahim" width="140"></p>
 
 # Hallo, ich bin Mahmud.
 
@@ -10,7 +10,7 @@ Mich fasziniert, wie aus einzelnen mechanischen, elektrischen und digitalen Baus
 
 Ich stehe am Anfang meines beruflichen Weges. Ich lerne durch kleine Experimente, Dokumentation, Tests und Rückfragen. Dabei nutze ich auch KI als Lern- und Entwicklungshilfe. Nicht alles beherrsche ich schon – mir ist wichtig, die Grundlagen selbst zu verstehen und meine Arbeit Schritt für Schritt verbessern zu können.
 
-[**MI LAB – Interaktives Portfolio**](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/) · [Digital Twin ausprobieren](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) · [LinkedIn](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
+[**Interaktives Technikportfolio**](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/) · [Digital Twin ausprobieren](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) · [LinkedIn](https://www.linkedin.com/in/mahmud-ibrahim-tech/)
 
 ---
 
@@ -25,11 +25,11 @@ Fünf eigenständige Lernsimulationen und ein integriertes Modell. Die Demos sin
 | [Smart Factory Monitoring](https://github.com/mahmud-ibrahim-tech/smart-factory-monitoring) | Temperaturüberwachung, Zustände, Datenverläufe | [Live-Demo](https://mahmud-smart-factory.streamlit.app/) |
 | [Smart Traffic Light Control](https://github.com/mahmud-ibrahim-tech/smart-traffic-light-control) | Zustandsautomaten, Timing und Ereignisse | [Live-Demo](https://mahmud-smart-traffic.streamlit.app/) |
 | [Industrial Cyber-Physical Security](https://github.com/mahmud-ibrahim-tech/industrial-cyber-physical-security) | Synthetische Sensordaten, regelbasierte Erkennung, OT-Sicherheit | [Live-Demo](https://mahmud-industrial-security.streamlit.app/) |
-| [MI LAB Digital Twin](docs/twin/README.md) | Zusammenspiel von Materialfluss, Robotik, Monitoring und Störungen | [Live-Demo](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) |
+| [Mahmud Ibrahim Digital Twin](docs/twin/README.md) | Zusammenspiel von Materialfluss, Robotik, Monitoring und Störungen | [Live-Demo](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) |
 
 > Alle Anwendungen sind Lernsimulationen mit vereinfachten Modellen. Sie sind keine realen Maschinensteuerungen oder zertifizierten Sicherheitssysteme. Kostenlose Streamlit-Demos können nach Inaktivität kurz aufwachen müssen.
 
-## Ein Blick ins MI LAB
+## Ein Blick ins Lernportfolio
 
 ![Digital Twin – tatsächlicher Bildschirm](docs/twin/preview.webp)
 
@@ -63,3 +63,8 @@ Kurmancî (Muttersprache) · Arabisch · Deutsch (B2-Zertifikat, im Alltag weite
 Bochum, Deutschland · [GitHub](https://github.com/mahmud-ibrahim-tech) · [Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
 
 > Neugierig bleiben. Fragen stellen. Weitermachen.
+
+
+## Herkunft, Rechte und Datenschutz
+
+[Quellen- und Rechtehinweise](SOURCE_PROVENANCE.md) · [Nutzungs- und Datenschutzhinweise](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/privacy.html). Lernprojekt mit KI-Unterstützung; keine industrielle Zertifizierung oder geschäftliche Zugehörigkeit.

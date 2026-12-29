@@ -5,7 +5,6 @@
   const links = m => "https://github.com/mahmud-ibrahim-tech/" + m.repo;
   let active = 0;
   let completed = new Set();
-  try { completed = new Set(JSON.parse(localStorage.getItem("mi-lab-progress-v1") || "[]").filter(id => modules.some(m => m.id === id))); } catch (_) {}
   const element = (tag, cls, value) => {const e=document.createElement(tag); if(cls)e.className=cls;if(value!==undefined)e.textContent=value;return e;};
   function progress() {
     $("score").textContent=completed.size + " / " + modules.length;
@@ -30,7 +29,6 @@
     $("status").textContent=option.good?"● CHALLENGE GELÖST":"● SIMULATION";
     if(option.good) {
       completed.add(m.id);
-      try {localStorage.setItem("mi-lab-progress-v1",JSON.stringify([...completed]));} catch(_){}
       progress();
       if(completed.size===modules.length) $("event").textContent="Alle fünf Challenges gelöst. Neugier ist ein guter Anfang.";
     }
@@ -61,7 +59,7 @@
     button.append(image,body,marker);button.addEventListener("click",()=>select(index,true));$("module-grid").append(button);
     const row=element("div","recruiter-row");const intro=element("div","");intro.append(element("h3","",m.title),element("p","",m.description),element("small","",m.tests+" verifizierte Tests · "+m.tech));
     const actions=element("div","actions");
-    for(const [label,url,cls] of [["Demo ↗",m.demo,"primary"],["Code ↗",links(m),"secondary"]]){const a=element("a",cls,label);a.href=url;a.target="_blank";a.rel="noopener";actions.append(a);}
+    for(const [label,url,cls] of [["Demo ↗",m.demo,"primary"],["Code ↗",links(m),"secondary"]]){const a=element("a",cls,label);a.href=url;a.target="_blank";a.rel="noopener noreferrer";actions.append(a);}
     row.append(intro,actions);$("recruiter-list").append(row);
   }
   $("next").addEventListener("click",()=>select(active+1,true));

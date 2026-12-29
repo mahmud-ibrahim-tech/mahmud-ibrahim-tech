@@ -14,7 +14,7 @@ Ich stehe am Anfang meines beruflichen Weges. Ich lerne durch kleine Experimente
 
 ## Was ich bisher gebaut habe
 
-Fünf eigenständige Lernsimulationen und ein integriertes Modell. Die Demos sind interaktiv; die Quellcodes und Dokumentationen sind öffentlich.
+Fünf eigenständige Lernsimulationen, ein integriertes Modell und ein Labor für erklärbare vorausschauende Wartung. Die Demos sind interaktiv; die Quellcodes und Dokumentationen sind öffentlich.
 
 | Projekt | Was ich damit erkunde | Ausprobieren |
 | --- | --- | --- |
@@ -24,6 +24,7 @@ Fünf eigenständige Lernsimulationen und ein integriertes Modell. Die Demos sin
 | [Smart Traffic Light Control](https://github.com/mahmud-ibrahim-tech/smart-traffic-light-control) | Zustandsautomaten, Timing und Ereignisse | [Live-Demo](https://mahmud-smart-traffic.streamlit.app/) |
 | [Industrial Cyber-Physical Security](https://github.com/mahmud-ibrahim-tech/industrial-cyber-physical-security) | Synthetische Sensordaten, regelbasierte Erkennung, OT-Sicherheit | [Live-Demo](https://mahmud-industrial-security.streamlit.app/) |
 | [Mahmud Ibrahim Digital Twin](docs/twin/README.md) | Zusammenspiel von Materialfluss, Robotik, Monitoring und Störungen | [Live-Demo](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) |
+| [Predictive Maintenance Learning Lab](https://github.com/mahmud-ibrahim-tech/predictive-maintenance-lab) | Synthetische Motordaten, erklärbare logistische Regression, Blinddiagnose | [Live-Demo](https://mahmud-ibrahim-tech.github.io/predictive-maintenance-lab/) |
 
 > Alle Anwendungen sind Lernsimulationen mit vereinfachten Modellen. Sie sind keine realen Maschinensteuerungen oder zertifizierten Sicherheitssysteme. Kostenlose Streamlit-Demos können nach Inaktivität kurz aufwachen müssen.
 
@@ -40,7 +41,7 @@ Fünf eigenständige Lernsimulationen und ein integriertes Modell. Die Demos sin
 - Objektorientierte Grundlagen, Zustandslogik, Visualisierung und automatisierte Tests
 - Grundlagen in Java, C/C++, JavaScript, HTML/CSS und SQL
 
-Die einzelnen Repositories enthalten Anleitungen zum Starten und Testen. Die früher dokumentierte Summe von 74 automatisierten Tests (Dezember 2026) ist ein Zwischenstand, kein Nachweis für industrielle Einsatzreife. Den aktuellen Status zeigen die jeweiligen GitHub-Actions-Seiten.
+Die einzelnen Repositories enthalten Anleitungen zum Starten und Testen. Die dokumentierte Summe von 86 automatisierten Tests (Dezember 2026) ist ein Zwischenstand, kein Nachweis für industrielle Einsatzreife. Den aktuellen Status zeigen die jeweiligen GitHub-Actions-Seiten.
 
 ## Was ich als Nächstes verstehen möchte
 

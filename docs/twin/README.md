@@ -2,7 +2,32 @@
 
 **Mahmud Ibrahim** · Educational project, not a physical digital twin or a safety-certified control system.
 
-## Try it
+## Warum dieses Modell?
+
+Wie hängen Materialfluss, Roboterbewegung, Temperatur und Anlagenzustände in einer Fabrik zusammen? Das ist die Frage hinter dieser vereinfachten Lernsimulation. Ich möchte das Zusammenspiel der Systeme verstehen, nicht eine echte Anlage nachbilden.
+
+[**Interaktive Demo öffnen**](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/) · [Tests & GitHub Actions](https://github.com/mahmud-ibrahim-tech/mahmud-ibrahim-tech/actions) · [MI LAB Portfolio](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/)
+
+## Vereinfachtes Funktionsmodell
+
+```mermaid
+flowchart LR
+  A["Anlieferung"] --> B["Materiallager"]
+  B --> C["Förderband"]
+  C --> D["Roboter / Produktion"]
+  D --> E["Fertigteile"]
+  F["Temperaturmodell"] --> G["Zustands- und Schutzlogik"]
+  H["Simulierte Störung"] --> G
+  G --> C
+  G --> D
+  D --> F
+```
+
+*Didaktisches Modell; keine echte Maschinensteuerung.*
+
+## Technical guide – English
+
+### Try it
 [Live simulation](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/)
 
 A deterministic model illustrates interactions between five engineering domains: traffic-controlled delivery, material flow, robot production, temperature monitoring and safety response to a simulated anomaly. The original five Streamlit projects are linked but retain their own independent data and code.

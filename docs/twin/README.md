@@ -49,3 +49,10 @@ Start a shift. Observe inventory and completed parts; aim for 45 parts while mai
 5. Future: connect data through a documented, simulated API rather than coupling front-end sessions.
 
 All values are illustrative model assumptions, not validated plant measurements. No real device, network traffic, user data or external API is touched.
+
+
+## Einblick in die laufende Simulation
+
+![Digital Twin – tatsächlicher Bildschirm](preview.webp)
+
+[Kurze Aufnahme der Simulation (MP4)](demo.mp4) – sechs aufeinanderfolgende Takte, ohne Ton.

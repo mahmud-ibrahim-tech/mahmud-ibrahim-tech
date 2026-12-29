@@ -29,6 +29,12 @@ Fünf eigenständige Lernsimulationen und ein integriertes Modell. Die Demos sin
 
 > Alle Anwendungen sind Lernsimulationen mit vereinfachten Modellen. Sie sind keine realen Maschinensteuerungen oder zertifizierten Sicherheitssysteme. Kostenlose Streamlit-Demos können nach Inaktivität kurz aufwachen müssen.
 
+## Ein Blick ins MI LAB
+
+![Digital Twin – tatsächlicher Bildschirm](docs/twin/preview.webp)
+
+[Kurzes Video der laufenden Simulation (MP4)](docs/twin/demo.mp4) · [Interaktiv ausprobieren](https://mahmud-ibrahim-tech.github.io/mahmud-ibrahim-tech/twin/)
+
 ## Was ich bereits praktisch einsetze
 
 - Python, Git und GitHub

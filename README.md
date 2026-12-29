@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/logo.webp" alt="MI LAB — Mahmud Ibrahim" width="116"></p>
+<p align="center"><img src="docs/banner.webp" alt="MI LAB — Mahmud Ibrahim: künstlerische Illustration eines technischen Lernarbeitsplatzes" width="100%"></p>
 
 # Hallo, ich bin Mahmud.
 

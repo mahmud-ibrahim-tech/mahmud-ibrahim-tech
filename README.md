@@ -12,6 +12,10 @@ Ich stehe am Anfang meines beruflichen Weges. Ich lerne durch kleine Experimente
 
 ---
 
+## Lernpfad und praktische Übungen
+
+[**Lernpfad zu allen sieben Projekten**](LEARNING_GUIDE.md) – konkrete Codeübungen, Tests, Verständnisfragen und Interview-Übungen. Diese Aufgaben dienen dem eigenen Lernen; sie sind keine behaupteten, bereits erworbenen Nachweise.
+
 ## Was ich bisher gebaut habe
 
 Fünf eigenständige Lernsimulationen, ein integriertes Modell und ein Labor für erklärbare vorausschauende Wartung. Die Demos sind interaktiv; die Quellcodes und Dokumentationen sind öffentlich.

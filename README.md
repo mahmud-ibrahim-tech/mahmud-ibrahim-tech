@@ -1,5 +1,3 @@
-<p align="center"><img src="docs/logo.webp" alt="Persönliches Monogramm – Mahmud Ibrahim" width="140"></p>
-
 # Hallo, ich bin Mahmud.
 
 **Technik verstehen. Ideen ausprobieren. Aus Fehlern lernen.**

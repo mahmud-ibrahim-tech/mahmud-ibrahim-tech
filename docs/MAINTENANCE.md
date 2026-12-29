@@ -6,7 +6,7 @@ Statisches Portfolio von Mahmud Ibrahim. Keine externe Bibliothek, keine Server-
 - `app.js`: Navigation, Rückmeldungen, Fortschritt im Arbeitsspeicher der Seite und Recruiter Mode.
 - `style.css`: visuelle Identität, Bildausschnitte, responsive Darstellung und reduzierte Animationen.
 - `index.html`: Profil und Struktur; die verifizierte Gesamtzahl der Tests hier aktualisieren, wenn die Projekte wachsen.
-- `logo.webp` / `brand-board.webp`: KI-generierte Illustrationen. Das Board ist ein historischer Entwurf; aktuelle Projektkarten verwenden echte Aufnahmen aus `previews/`.
+- Identität: nur der ausgeschriebene Name; keine Logo- oder Profilbilddateien. Projektkarten verwenden echte historische Aufnahmen aus `previews/`.
 - Live-Simulationen bleiben eigenständig. Die Challenges sind vereinfachte Beispiele, die keine Daten zu realen Maschinen übertragen.
 
 Neue Station: einen Eintrag in `modules.js` anlegen, eine CSS-Bildklasse ergänzen, Testzahlen prüfen und die Links im Recruiter Mode und den Projektkarten testen. Keine Anmeldedaten im Portfolio speichern.
